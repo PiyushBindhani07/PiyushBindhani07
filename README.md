@@ -1,60 +1,82 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=220&section=header&text=Piyush%20Bindhani&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="Piyush Bindhani"/>
+![Piyush Bindhani — Developer portfolio](assets/header.svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Exploring+AI+%26+Web+Development;Learning+by+Building" alt="B.Tech CSE student | Learning by building"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyushbindhani/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/PiyushBindhani07?tab=repositories)
 
-**Think. Build. Innovate.**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyushbindhani/)
+**B.Tech CSE student · Aspiring software engineer · Navi Mumbai, India**
 
 </div>
 
 ## About me
 
-I'm a B.Tech Computer Science student at ITM University, exploring software development, AI and IoT through hands-on projects. I enjoy turning ideas into practical applications and improving my skills one project at a time.
+I'm a Computer Science and Engineering student at ITM University, learning how to turn ideas into practical software. I'm interested in web development, AI, automation and smart devices, with a focus on building a strong foundation in programming through hands-on projects.
 
-- Currently learning Python, JavaScript and Git.
-- Interested in web development, automation and smart devices.
-- Based in Navi Mumbai, India.
-
-## Technologies I'm learning
+## Technical toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Python, HTML, CSS, JavaScript, Git, GitHub, VS Code"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
+
+| Area | Currently practicing |
+| :--- | :--- |
+| Programming | Python and JavaScript fundamentals |
+| Web development | HTML, CSS, DOM and form validation |
+| Version control | Git and GitHub |
+| IoT prototyping | Tinkercad circuit simulations |
 
 ## Project portfolio
 
-A selection of my academic and learning projects. Source repositories are yet to be published.
+### Published on GitHub
 
-| Project | What it does | Technology |
+- **[testlabs](https://github.com/PiyushBindhani07/testlabs)** — Git and GitHub lab repository.
+
+### Academic projects
+
+| Project | What I explored | Stack |
 | :--- | :--- | :--- |
-| ITMVERSE | College event registration and campus engagement | HTML, CSS, JavaScript |
-| Smart Parking System | Parking management and balance tracking | Python |
-| Student Management System | Student record management | JavaScript |
-| IoT Simulations | Smart device circuit simulations | Tinkercad |
-| Shopping Billing System | Calculates product totals and generates bills | Python |
+| **ITMVERSE** | College event registration and campus engagement | HTML, CSS, JavaScript |
+| **Smart Parking System** | Parking sessions, balance tracking and payment logic | Python |
+| **Student Management System** | Student records and data operations | JavaScript |
+| **IoT Simulations** | Smart device circuits and prototyping | Tinkercad |
+| **Shopping Billing System** | Product quantities, prices and bill calculations | Python |
+
+*Source repositories for these academic projects have not yet been published.*
+
+## Current learning goals
+
+- Strengthen programming fundamentals and problem-solving.
+- Build responsive and accessible web applications.
+- Practice Git workflows and clear project documentation.
+- Explore practical AI and IoT applications.
 
 ## GitHub activity
 
-<div align="center">
+[View my contribution activity](https://github.com/PiyushBindhani07) · [Explore all repositories](https://github.com/PiyushBindhani07?tab=repositories)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=PiyushBindhani07&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiyushBindhani07&layout=compact&theme=tokyonight&hide_border=true" alt="Language statistics"/>
+<details>
+<summary>View dynamic GitHub statistics</summary>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=PiyushBindhani07&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=PiyushBindhani07&show_icons=true&theme=tokyonight&hide_border=true)
 
-</div>
+![Contribution streak](https://streak-stats.demolab.com?user=PiyushBindhani07&theme=tokyonight&hide_border=true)
+
+</details>
 
 ---
 
 <div align="center">
 
-**Curiosity → Learning → Building**
+**Learn deliberately. Build consistently. Improve continuously.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=100&section=footer" alt=""/>
+[Let's connect on LinkedIn](https://www.linkedin.com/in/piyushbindhani/)
 
 </div>
